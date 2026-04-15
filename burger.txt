@@ -1,5 +1,7 @@
-steak
+steak 
 salade
 tomate
 cornichon
 fromage
+bacon
+sauce barbecue
